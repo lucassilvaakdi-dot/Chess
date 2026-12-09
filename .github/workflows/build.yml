@@ -11,7 +11,6 @@ jobs:
       - run: unzip -q ChessBot.zip
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
-      - uses: android-actions/setup-android@v3
       - name: Compilar Stockfish
         working-directory: ChessBot
         run: |
